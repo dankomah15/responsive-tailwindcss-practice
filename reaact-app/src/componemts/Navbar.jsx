@@ -3,9 +3,9 @@ import React from "react";
 
 const Navbar = () => {
   return (
-    <section className="flex gap-8 flex-col md:flex flex-row md:text-left md:items-center">
+    <section className=" flex  gap-8 flex-col lg:grid grid-cols-2">
       <div>
-        <img src="./photo.jpg" alt="" className="w-full rounded-lg"/>
+        <img src="./photo.jpg" alt="" className=" rounded-lg" />
 
       </div>
       <div>
